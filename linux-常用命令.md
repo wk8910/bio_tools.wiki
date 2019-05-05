@@ -303,3 +303,12 @@ grub2-editenv list
 rpm -vih https://dl.fedoraproject.org/pub/epel/7/x86_64/Packages/e/epel-release-7-11.noarch.rpm
 然后
 yum clean all && yum makecache
+
+- ssh 的"debug1: Exit status -1"错误
+[ssh-localhost-exits-with-debug1-exit-status-1](https://serverfault.com/questions/415360/ssh-localhost-exits-with-debug1-exit-status-1)
+运行
+```
+chown root:root /var/empty
+chmod 755 /var/empty
+chmod 711 /var/empty/sshd
+```
