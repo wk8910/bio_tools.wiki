@@ -312,3 +312,11 @@ chown root:root /var/empty
 chmod 755 /var/empty
 chmod 711 /var/empty/sshd
 ```
+
+- 普通用户使用docker
+```
+groupadd docker
+gpasswd -a wangkun docker
+systemctl restart docker
+```
+然后退出重新登录账号
