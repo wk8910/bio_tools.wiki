@@ -320,3 +320,9 @@ gpasswd -a wangkun docker
 systemctl restart docker
 ```
 然后退出重新登录账号
+
+- cpu优化为性能模式
+```
+cpupower -c all frequency-set -g performance
+cpupower monitor -i 1  通过这个查看频率
+```
