@@ -344,3 +344,16 @@ else:
     readline.parse_and_bind("tab: complete")
 ```
 
+- pbs提交任务不运行
+用了一下showbf -v这个命令
+发现
+```
+ERROR:    cannot send request to server localhost:42559 (server may not be running)
+ERROR:    cannot request service (status)
+```
+在网上搜了一下，是maui没有启动的问题
+```
+/etc/init.d/maui.d start
+```
+启动一下就好了
+
