@@ -345,7 +345,7 @@ else:
 ```
 
 ### pbs提交任务不运行
-用了一下showbf -v这个命令
+用了一下showbf -v这个命令  
 发现
 ```
 ERROR:    cannot send request to server localhost:42559 (server may not be running)
@@ -357,3 +357,7 @@ ERROR:    cannot request service (status)
 ```
 启动一下就好了
 
+### pbs修改用户核心数限制
+在/opt里面找到maui.cfg  
+修改MAXPROC参数  
+然后重启maui
