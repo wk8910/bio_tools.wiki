@@ -361,3 +361,8 @@ ERROR:    cannot request service (status)
 在/opt里面找到maui.cfg  
 修改MAXPROC参数  
 然后重启maui
+
+### pbs将节点下架offline
+```
+pbsnodes -o node4
+```
