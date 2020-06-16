@@ -366,3 +366,8 @@ ERROR:    cannot request service (status)
 ```
 pbsnodes -o node4
 ```
+
+### ssh登录过慢的解决办法
+修改/etc/ssh/sshd_config  
+将GSSAPIAuthentication修改为no  
+再加上UseDNS no这一行  
