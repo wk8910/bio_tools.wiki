@@ -364,8 +364,8 @@ ERROR:    cannot request service (status)
 
 ### pbs将节点下架offline
 ```
-pbsnodes -o node4 下架
-pbsnodes -c node4 上架
+pbsnodes -o node4 #下架
+pbsnodes -c node4 #上架
 ```
 
 ### ssh登录过慢的解决办法
