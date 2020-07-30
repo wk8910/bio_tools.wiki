@@ -372,3 +372,9 @@ pbsnodes -c node4 #上架
 修改/etc/ssh/sshd_config  
 将GSSAPIAuthentication修改为no  
 再加上UseDNS no这一行  
+
+### linux对磁盘读写测速
+```
+time dd if=test.log bs=8k count=300000 of=/dev/null
+time dd if=/dev/zero bs=8k count=300000 of=test.log
+```
