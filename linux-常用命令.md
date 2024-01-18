@@ -378,3 +378,9 @@ pbsnodes -c node4 #上架
 time dd if=test.log bs=8k count=300000 of=/dev/null
 time dd if=/dev/zero bs=8k count=300000 of=test.log
 ```
+
+### linux gnome terminal ctrl tab to next tab
+```
+gsettings set org.gnome.Terminal.Legacy.Keybindings:/org/gnome/terminal/legacy/keybindings/ next-tab '<Primary>Tab'
+gsettings set org.gnome.Terminal.Legacy.Keybindings:/org/gnome/terminal/legacy/keybindings/ prev-tab '<Primary><Shift>Tab'
+```
